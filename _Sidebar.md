@@ -15,7 +15,7 @@
 - [[Roadmap & Research Direction]]
 
 ## 🧩 Ecosystem & Usage
-- [[Open-Source Core vs Enterprise Tracks]]
+- [[Open‐Source Core vs Enterprise Tracks]]
 
 ---
 
