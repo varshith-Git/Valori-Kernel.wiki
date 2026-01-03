@@ -1,4 +1,4 @@
-# Why Valori Uses Fixed-Point Arithmetic
+# Why Fixed‐Point Arithmetic
 
 IEEE-754 floating-point is consistent in specification,
 but non-invariant in practice.
