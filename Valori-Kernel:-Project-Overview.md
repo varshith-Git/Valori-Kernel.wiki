@@ -1,32 +1,61 @@
-# Valori Kernel: Project Overview
+# Valori Kernel — Deterministic Substrate Compute Layer
 
-**Valori** is a deterministic computation kernel designed to eliminate **substrate-induced divergence** across heterogeneous architectures (x86 / ARM / GPU / embedded).
+Valori Kernel is a deterministic computation substrate designed to eliminate
+floating-point divergence across architectures (x86 / ARM / embedded).
 
-It serves as the **Virtual Substrate Layer ($\Sigma_v$)** for mission-critical AI, ensuring that computation is not an artifact of the hardware, but a mathematical constant.
+The goal is not to be a faster database or search engine.
 
-## The Core Mandate
-Valori provides:
-* **Fixed-Point Arithmetic Execution:** Eliminating floating-point drift at the ingest layer.
-* [cite_start]**Substrate-Invariant Memory Evolution:** Preserving the "World Line" of the agent across hardware migrations[cite: 1].
-* **Deterministic Ingestion + Transformation:** Acting as a "Boundary Operator" for incoming data.
-* **Reproducible State:** Enabling bit-exact replay and forensic audit.
+Valori enforces **bit-exact, reproducible state evolution** across hardware,
+by constraining computation before the substrate has an opportunity to diverge.
 
-## The Systems Constraint
-Valori treats determinism not as a numerical optimization problem, but as a **substrate-level systems constraint**.
+The kernel guarantees:
 
-The kernel operates on the premise that floating-point computation produces divergent world-lines across substrates even under:
-* Identical Models
-* Identical Code Paths
-* Identical Random Seeds
+- deterministic ingestion
+- deterministic arithmetic
+- deterministic snapshots + WAL replay
+- deterministic migration across machines
 
-## The Solution: A Virtual Substrate
-Valori introduces a deterministic execution layer that **normalizes computation** before the substrate has the opportunity to diverge. 
+Valori treats nondeterminism not as a numerical artifact,
+but as a **substrate-level systems failure mode**.
 
-The project focuses on:
-1.  **Correctness** over throughput.
-2.  **Reproducibility** over performance shortcuts.
-3.  **Verifiable Execution** over approximate arithmetic.
+This project is the open-source research core.
+Application-layer evaluator pipelines are built on top of the kernel
+and remain private.
 
-## Scope
-**Valori Kernel** is the open-source research core of the system.
-Commercial evaluator pipelines (Audit, Forensics) are built on top of the kernel but are not part of this open repository.
+---
+
+## Core Principles
+
+Valori prioritizes:
+
+1) correctness over speed  
+2) reproducibility over approximation  
+3) substrate continuity over floating-point convenience  
+
+The kernel exists for:
+
+- research
+- verification
+- compliance
+- safety-critical inference
+- deterministic analytics / forensics
+
+It is not intended to compete with:
+
+- FAISS
+- Pinecone
+- Milvus
+
+Those systems optimize for performance.
+
+Valori optimizes for **provable execution identity**.
+
+---
+
+## Mission
+
+To provide a **substrate-invariant deterministic execution boundary**
+that preserves state continuity across architectures.
+
+Valori is a foundation,
+not an application.
