@@ -27,6 +27,8 @@
 - Research Paper (arXiv)  
   https://arxiv.org/abs/2512.22280
 
+- HuggingFace 
+  https://huggingface.co/papers/2512.22280
 ---
 
 ## 🤝 Contributing
