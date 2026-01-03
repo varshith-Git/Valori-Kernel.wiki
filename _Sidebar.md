@@ -3,7 +3,7 @@
 ## 📌 Overview
 - [[Valori Kernel — Project Overview]]
 - [[The Deterministic Memory Problem]]
-- [[Why Fixed-Point Arithmetic]]
+- [[Why Fixed‐Point Arithmetic]]
 - [[Kernel Architecture]]
 
 ## 🧪 Determinism & Validation
