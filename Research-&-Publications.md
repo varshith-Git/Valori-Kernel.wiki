@@ -10,6 +10,9 @@ Primary research publication:
 arXiv:
 https://arxiv.org/abs/2512.22280
 
+HuggingFace:
+https://huggingface.co/papers/2512.22280
+
 The paper reframes nondeterminism as:
 
 - a continuity failure
