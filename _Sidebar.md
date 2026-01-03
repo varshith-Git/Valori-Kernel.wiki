@@ -8,7 +8,7 @@
 
 ## 🧪 Determinism & Validation
 - [[Determinism Guarantees & Test Methodology]]
-- [[Supported Substrates & Cross-Hardware Behavior]]
+- [[Supported Substrates & Cross‐Hardware Behavior]]
 
 ## 📚 Research
 - [[Research & Publications]]
